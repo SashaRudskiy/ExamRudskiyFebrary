@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Shoes Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <span id="user-display">Вы вошли как: Гость</span>
+            <h1>Магазин "Обувайка"</h1>
+        </div>
+    </header>
+
+    <div class="controls">
+        <input type="text" id="search" placeholder="Поиск товара...">
+        <select id="sort">
+            <option value="asc">По возрастанию цены</option>
+            <option value="desc">По убыванию цены</option>
+        </select>
+    </div>
+
+    <main id="product-container"></main>
+
+    <script src="script.js"></script>
+</body>
+</html>
